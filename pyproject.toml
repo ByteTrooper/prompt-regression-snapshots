@@ -1,0 +1,13 @@
+[project]
+name = "prompt-regression-snapshots"
+version = "0.1.0"
+description = "Golden-snapshot regression checks for LLM replies with masks, similarity, number tolerance and phrase rules."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
